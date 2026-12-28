@@ -32,7 +32,7 @@ export default function Home() {
           especially in the education space.
         </p>
         <p className="mb-6 text-lg sm:text-[19px]">
-          This past summer, I was a production engineer intern at{" "}
+          Last summer, I was a production engineer intern at{" "}
           <a
             href="https://meta.com"
             className="hover:underline"
@@ -69,6 +69,15 @@ export default function Home() {
             rel="noopener noreferrer"
           >
             RBC
+          </a>
+          ,{" "}
+          <a
+            href="https://www.trycandle.app"
+            className="hover:underline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Candle
           </a>
           , and{" "}
           <a
