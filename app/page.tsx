@@ -27,7 +27,7 @@ export default function Home() {
         <p className="mb-6 text-lg sm:text-[19px]">
           I love architecting innovative solutions to important (or just
           trivial) problems through cool software projects -- I've attended over
-          15+ hackathons! I&apos;m particularly interested in agentic AI for
+          15 hackathons! I&apos;m particularly interested in agentic AI for
           consumers and building socially impactful products, especially in the
           education space.
         </p>
