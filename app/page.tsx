@@ -13,7 +13,7 @@ export default function Home() {
           Krish Chopra
         </h1>
         <p className="mb-4 pt-6 text-lg sm:text-[19px]">
-          Hey there! I&apos;m Krish — a Computer Science student at the{" "}
+          Hey there! I&apos;m Krish -- a Computer Science student at the{" "}
           <a
             href="https://uwaterloo.ca/"
             className="hover:underline"
@@ -26,10 +26,10 @@ export default function Home() {
         </p>
         <p className="mb-6 text-lg sm:text-[19px]">
           I love architecting innovative solutions to important (or just
-          trivial) problems through software projects and hackathons (I lost
-          count after the 15th 🚀)... I&apos;m particularly interested in
-          agentic AI for consumers and building socially impactful products,
-          especially in the education space.
+          trivial) problems through cool software projects -- I've attended over
+          15+ hackathons! I&apos;m particularly interested in agentic AI for
+          consumers and building socially impactful products, especially in the
+          education space.
         </p>
         <p className="mb-6 text-lg sm:text-[19px]">
           Last summer, I was a production engineer intern at{" "}
@@ -51,7 +51,7 @@ export default function Home() {
           >
             Suno
           </a>{" "}
-          — an AI platform democratizing music creation and discovery. My past
+          -- an AI platform democratizing music creation and discovery. My past
           experience also includes SWE at{" "}
           <a
             href="https://birdseyepost.com"
@@ -95,7 +95,7 @@ export default function Home() {
           guitar and singing, practicing magic tricks, or trying to do more
           push/pull-ups. If you&apos;d like to connect about potential
           opportunities or even just chat, check out the links below and reach
-          out anytime at:{" "}
+          out anytime at{" "}
           <a
             href="mailto:krish.chopra@uwaterloo.ca"
             className="hover:underline"
